@@ -1,0 +1,1 @@
+# Welcome to the shourt-cut-like-linktree wiki!
